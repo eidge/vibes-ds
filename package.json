@@ -1,8 +1,11 @@
 {
-  "name": "@vibes/ds",
+  "name": "@eidge-vibes/ds",
   "version": "0.1.0",
   "description": "Vibes Design System — a component library built on shadcn/ui with Radix primitives, Tailwind CSS 4, and the Lyra theme.",
   "type": "module",
+  "publishConfig": {
+    "access": "public"
+  },
   "main": "./dist/index.cjs",
   "module": "./dist/index.js",
   "types": "./dist/index.d.ts",

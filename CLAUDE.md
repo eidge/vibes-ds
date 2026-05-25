@@ -1,8 +1,8 @@
-# CLAUDE.md — @vibes/ds
+# CLAUDE.md — @eidge-vibes/ds
 
 ## What this project is
 
-A publishable npm design system package (`@vibes/ds`) built on **shadcn/ui** with the **Radix Lyra** style, **yellow** primary / **zinc** base color scheme, **Public Sans** font, and **Tailwind CSS 4**. It wraps 55 shadcn components into a single importable library with ESM + CJS output, TypeScript declarations, and a standalone CSS theme file.
+A publishable npm design system package (`@eidge-vibes/ds`) built on **shadcn/ui** with the **Radix Lyra** style, **yellow** primary / **zinc** base color scheme, **Public Sans** font, and **Tailwind CSS 4**. It wraps 55 shadcn components into a single importable library with ESM + CJS output, TypeScript declarations, and a standalone CSS theme file.
 
 ## Commands
 
@@ -56,9 +56,9 @@ Components use `@/` path alias (→ `./src/`). This is configured in both `tscon
 - **Direct dependencies** (shipped with the package): `radix-ui`, `class-variance-authority`, `clsx`, `tailwind-merge`, `tw-animate-css`, `lucide-react`, `@fontsource-variable/public-sans`, `@base-ui/react`
 
 ### Consumer setup
-Consumers import CSS (`import "@vibes/ds/styles.css"`) and must configure their Tailwind to scan component files:
+Consumers import CSS (`import "@eidge-vibes/ds/styles.css"`) and must configure their Tailwind to scan component files:
 ```css
-@source "./node_modules/@vibes/ds/dist/**/*.js";
+@source "./node_modules/@eidge-vibes/ds/dist/**/*.js";
 ```
 
 ## How to add a new shadcn component
@@ -128,7 +128,7 @@ One-line description.
 **Variants:** `variant1`, `variant2` (if applicable)
 
 \`\`\`tsx
-import { Name1, Name2 } from "@vibes/ds"
+import { Name1, Name2 } from "@eidge-vibes/ds"
 
 <Name1>usage example</Name1>
 \`\`\`

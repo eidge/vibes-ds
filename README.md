@@ -1,4 +1,4 @@
-# @vibes/ds
+# @eidge-vibes/ds
 
 A design system built on [shadcn/ui](https://ui.shadcn.com) with Radix primitives, Tailwind CSS 4, and the Lyra theme.
 
@@ -12,26 +12,26 @@ A design system built on [shadcn/ui](https://ui.shadcn.com) with Radix primitive
 ## Quick Start
 
 ```bash
-npm install @vibes/ds
+npm install @eidge-vibes/ds
 ```
 
 Import the CSS in your app entry:
 
 ```tsx
-import "@vibes/ds/styles.css"
+import "@eidge-vibes/ds/styles.css"
 ```
 
 Add to your Tailwind content source:
 
 ```css
 @import "tailwindcss";
-@source "./node_modules/@vibes/ds/dist/**/*.js";
+@source "./node_modules/@eidge-vibes/ds/dist/**/*.js";
 ```
 
 Use components:
 
 ```tsx
-import { Button, Card, CardHeader, CardTitle, CardContent } from "@vibes/ds"
+import { Button, Card, CardHeader, CardTitle, CardContent } from "@eidge-vibes/ds"
 
 export function Example() {
   return (

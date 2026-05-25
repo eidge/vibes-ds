@@ -1,11 +1,11 @@
-# @vibes/ds — Installation & Setup
+# @eidge-vibes/ds — Installation & Setup
 
 ## Installation
 
 ```bash
-npm install @vibes/ds
+npm install @eidge-vibes/ds
 # or
-pnpm add @vibes/ds
+pnpm add @eidge-vibes/ds
 ```
 
 ### Peer Dependencies
@@ -33,7 +33,7 @@ Optional (install only if you use these components):
 In your app's entry point (e.g., `main.tsx` or `layout.tsx`):
 
 ```tsx
-import "@vibes/ds/styles.css"
+import "@eidge-vibes/ds/styles.css"
 ```
 
 ### 2. Configure Tailwind Content
@@ -44,13 +44,13 @@ In your main CSS file:
 
 ```css
 @import "tailwindcss";
-@source "./node_modules/@vibes/ds/dist/**/*.js";
+@source "./node_modules/@eidge-vibes/ds/dist/**/*.js";
 ```
 
 ### 3. Use Components
 
 ```tsx
-import { Button, Card, CardHeader, CardTitle, CardContent } from "@vibes/ds"
+import { Button, Card, CardHeader, CardTitle, CardContent } from "@eidge-vibes/ds"
 
 function App() {
   return (
@@ -72,7 +72,7 @@ function App() {
 
 ```tsx
 // main.tsx
-import "@vibes/ds/styles.css"
+import "@eidge-vibes/ds/styles.css"
 import "./index.css" // your app CSS
 ```
 
@@ -80,7 +80,7 @@ import "./index.css" // your app CSS
 
 ```tsx
 // app/layout.tsx
-import "@vibes/ds/styles.css"
+import "@eidge-vibes/ds/styles.css"
 
 export default function RootLayout({ children }: { children: React.ReactNode }) {
   return (
@@ -91,12 +91,12 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
 }
 ```
 
-Since all @vibes/ds components are client components, use them in Client Components:
+Since all @eidge-vibes/ds components are client components, use them in Client Components:
 
 ```tsx
 "use client"
 
-import { Button } from "@vibes/ds"
+import { Button } from "@eidge-vibes/ds"
 
 export function MyButton() {
   return <Button onClick={() => alert("clicked")}>Click</Button>
@@ -107,7 +107,7 @@ export function MyButton() {
 
 ```tsx
 // pages/_app.tsx
-import "@vibes/ds/styles.css"
+import "@eidge-vibes/ds/styles.css"
 import type { AppProps } from "next/app"
 
 export default function App({ Component, pageProps }: AppProps) {

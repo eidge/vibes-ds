@@ -1,11 +1,11 @@
-# @vibes/ds — Component Reference
+# @eidge-vibes/ds — Component Reference
 
-> **For LLM agents:** This file contains a complete reference of all components in the @vibes/ds design system. Each component section includes its import path, exported symbols, props/variants, and usage examples. Use `import { ComponentName } from "@vibes/ds"` for all components.
+> **For LLM agents:** This file contains a complete reference of all components in the @eidge-vibes/ds design system. Each component section includes its import path, exported symbols, props/variants, and usage examples. Use `import { ComponentName } from "@eidge-vibes/ds"` for all components.
 
 ## Installation
 
 ```bash
-npm install @vibes/ds
+npm install @eidge-vibes/ds
 ```
 
 Consumer must also have `tailwindcss@^4`, `react@^18 || ^19`, and `react-dom@^18 || ^19`.
@@ -13,14 +13,14 @@ Consumer must also have `tailwindcss@^4`, `react@^18 || ^19`, and `react-dom@^18
 Import the design system CSS in your app entry:
 
 ```tsx
-import "@vibes/ds/styles.css"
+import "@eidge-vibes/ds/styles.css"
 ```
 
 For Tailwind to resolve utility classes used by components, add to your Tailwind content config:
 
 ```js
 // In your CSS or tailwind config
-@source "./node_modules/@vibes/ds/dist/**/*.js";
+@source "./node_modules/@eidge-vibes/ds/dist/**/*.js";
 ```
 
 ---
@@ -32,7 +32,7 @@ For Tailwind to resolve utility classes used by components, add to your Tailwind
 Merges class names with Tailwind conflict resolution.
 
 ```tsx
-import { cn } from "@vibes/ds"
+import { cn } from "@eidge-vibes/ds"
 
 cn("px-2 py-1", conditional && "bg-primary", className)
 ```
@@ -46,7 +46,7 @@ cn("px-2 py-1", conditional && "bg-primary", className)
 Returns `true` when the viewport is below the mobile breakpoint (768px).
 
 ```tsx
-import { useIsMobile } from "@vibes/ds"
+import { useIsMobile } from "@eidge-vibes/ds"
 
 const isMobile = useIsMobile()
 ```
@@ -58,7 +58,7 @@ const isMobile = useIsMobile()
 Vertically collapsing content sections.
 
 ```tsx
-import { Accordion, AccordionItem, AccordionTrigger, AccordionContent } from "@vibes/ds"
+import { Accordion, AccordionItem, AccordionTrigger, AccordionContent } from "@eidge-vibes/ds"
 
 <Accordion type="single" collapsible>
   <AccordionItem value="item-1">
@@ -81,7 +81,7 @@ Displays a callout for important information.
 **Variants:** `default`, `destructive`
 
 ```tsx
-import { Alert, AlertTitle, AlertDescription } from "@vibes/ds"
+import { Alert, AlertTitle, AlertDescription } from "@eidge-vibes/ds"
 
 <Alert variant="destructive">
   <AlertTitle>Error</AlertTitle>
@@ -102,7 +102,7 @@ import {
   AlertDialog, AlertDialogTrigger, AlertDialogContent, AlertDialogHeader,
   AlertDialogTitle, AlertDialogDescription, AlertDialogFooter,
   AlertDialogAction, AlertDialogCancel,
-} from "@vibes/ds"
+} from "@eidge-vibes/ds"
 
 <AlertDialog>
   <AlertDialogTrigger asChild><Button>Delete</Button></AlertDialogTrigger>
@@ -126,7 +126,7 @@ import {
 Displays content within a fixed aspect ratio.
 
 ```tsx
-import { AspectRatio } from "@vibes/ds"
+import { AspectRatio } from "@eidge-vibes/ds"
 
 <AspectRatio ratio={16 / 9}>
   <img src="..." alt="..." className="object-cover" />
@@ -142,7 +142,7 @@ Displays a user avatar image with a fallback.
 **Exports:** `Avatar`, `AvatarImage`, `AvatarFallback`, `AvatarGroup`, `AvatarGroupCount`, `AvatarBadge`
 
 ```tsx
-import { Avatar, AvatarImage, AvatarFallback } from "@vibes/ds"
+import { Avatar, AvatarImage, AvatarFallback } from "@eidge-vibes/ds"
 
 <Avatar>
   <AvatarImage src="/avatar.png" alt="User" />
@@ -159,7 +159,7 @@ Small status descriptor.
 **Variants:** `default`, `secondary`, `destructive`, `outline`, `ghost`, `link`
 
 ```tsx
-import { Badge } from "@vibes/ds"
+import { Badge } from "@eidge-vibes/ds"
 
 <Badge variant="secondary">New</Badge>
 ```
@@ -173,7 +173,7 @@ Navigation breadcrumb trail.
 **Exports:** `Breadcrumb`, `BreadcrumbList`, `BreadcrumbItem`, `BreadcrumbLink`, `BreadcrumbPage`, `BreadcrumbSeparator`, `BreadcrumbEllipsis`
 
 ```tsx
-import { Breadcrumb, BreadcrumbList, BreadcrumbItem, BreadcrumbLink, BreadcrumbPage, BreadcrumbSeparator } from "@vibes/ds"
+import { Breadcrumb, BreadcrumbList, BreadcrumbItem, BreadcrumbLink, BreadcrumbPage, BreadcrumbSeparator } from "@eidge-vibes/ds"
 
 <Breadcrumb>
   <BreadcrumbList>
@@ -197,7 +197,7 @@ Interactive button with multiple variants and sizes.
 **Props:** `variant`, `size`, `asChild` (boolean — render as child element), `disabled`
 
 ```tsx
-import { Button } from "@vibes/ds"
+import { Button } from "@eidge-vibes/ds"
 
 <Button variant="outline" size="sm">Click me</Button>
 <Button size="icon"><PlusIcon /></Button>
@@ -214,8 +214,8 @@ Groups multiple buttons together.
 **Exports:** `ButtonGroup`, `ButtonGroupSeparator`, `ButtonGroupText`, `buttonGroupVariants`
 
 ```tsx
-import { ButtonGroup, ButtonGroupSeparator } from "@vibes/ds"
-import { Button } from "@vibes/ds"
+import { ButtonGroup, ButtonGroupSeparator } from "@eidge-vibes/ds"
+import { Button } from "@eidge-vibes/ds"
 
 <ButtonGroup>
   <Button variant="outline">Left</Button>
@@ -233,7 +233,7 @@ Date picker calendar. Requires `react-day-picker` and `date-fns` as peer depende
 **Exports:** `Calendar`, `CalendarDayButton`
 
 ```tsx
-import { Calendar } from "@vibes/ds"
+import { Calendar } from "@eidge-vibes/ds"
 
 <Calendar mode="single" selected={date} onSelect={setDate} />
 ```
@@ -249,7 +249,7 @@ Container for related content.
 **Props (Card):** `size` — `"default"` | `"sm"`
 
 ```tsx
-import { Card, CardHeader, CardTitle, CardDescription, CardContent, CardFooter } from "@vibes/ds"
+import { Card, CardHeader, CardTitle, CardDescription, CardContent, CardFooter } from "@eidge-vibes/ds"
 
 <Card>
   <CardHeader>
@@ -270,7 +270,7 @@ Scrollable carousel. Requires `embla-carousel-react` peer dependency.
 **Exports:** `Carousel`, `CarouselContent`, `CarouselItem`, `CarouselPrevious`, `CarouselNext`, `useCarousel`, `type CarouselApi`
 
 ```tsx
-import { Carousel, CarouselContent, CarouselItem, CarouselPrevious, CarouselNext } from "@vibes/ds"
+import { Carousel, CarouselContent, CarouselItem, CarouselPrevious, CarouselNext } from "@eidge-vibes/ds"
 
 <Carousel>
   <CarouselContent>
@@ -291,7 +291,7 @@ Chart components built on Recharts. Requires `recharts` peer dependency.
 **Exports:** `ChartContainer`, `ChartTooltip`, `ChartTooltipContent`, `ChartLegend`, `ChartLegendContent`, `ChartStyle`, `type ChartConfig`
 
 ```tsx
-import { ChartContainer, ChartTooltip, ChartTooltipContent, type ChartConfig } from "@vibes/ds"
+import { ChartContainer, ChartTooltip, ChartTooltipContent, type ChartConfig } from "@eidge-vibes/ds"
 
 const config: ChartConfig = {
   revenue: { label: "Revenue", color: "var(--chart-1)" },
@@ -309,7 +309,7 @@ const config: ChartConfig = {
 Toggle checkbox input.
 
 ```tsx
-import { Checkbox } from "@vibes/ds"
+import { Checkbox } from "@eidge-vibes/ds"
 
 <Checkbox id="terms" />
 ```
@@ -323,7 +323,7 @@ Expandable/collapsible content area.
 **Exports:** `Collapsible`, `CollapsibleTrigger`, `CollapsibleContent`
 
 ```tsx
-import { Collapsible, CollapsibleTrigger, CollapsibleContent } from "@vibes/ds"
+import { Collapsible, CollapsibleTrigger, CollapsibleContent } from "@eidge-vibes/ds"
 
 <Collapsible>
   <CollapsibleTrigger>Toggle</CollapsibleTrigger>
@@ -340,7 +340,7 @@ Searchable select/autocomplete.
 **Exports:** `Combobox`, `ComboboxInput`, `ComboboxContent`, `ComboboxList`, `ComboboxItem`, `ComboboxGroup`, `ComboboxLabel`, `ComboboxCollection`, `ComboboxEmpty`, `ComboboxSeparator`, `ComboboxChips`, `ComboboxChip`, `ComboboxChipsInput`, `ComboboxTrigger`, `ComboboxValue`, `useComboboxAnchor`
 
 ```tsx
-import { Combobox, ComboboxTrigger, ComboboxValue, ComboboxContent, ComboboxInput, ComboboxList, ComboboxItem, ComboboxEmpty } from "@vibes/ds"
+import { Combobox, ComboboxTrigger, ComboboxValue, ComboboxContent, ComboboxInput, ComboboxList, ComboboxItem, ComboboxEmpty } from "@eidge-vibes/ds"
 
 <Combobox>
   <ComboboxTrigger><ComboboxValue placeholder="Select..." /></ComboboxTrigger>
@@ -363,7 +363,7 @@ Command palette / search interface. Requires `cmdk` peer dependency.
 **Exports:** `Command`, `CommandDialog`, `CommandInput`, `CommandList`, `CommandEmpty`, `CommandGroup`, `CommandItem`, `CommandShortcut`, `CommandSeparator`
 
 ```tsx
-import { Command, CommandInput, CommandList, CommandEmpty, CommandGroup, CommandItem } from "@vibes/ds"
+import { Command, CommandInput, CommandList, CommandEmpty, CommandGroup, CommandItem } from "@eidge-vibes/ds"
 
 <Command>
   <CommandInput placeholder="Search..." />
@@ -385,7 +385,7 @@ Right-click context menu.
 **Exports:** `ContextMenu`, `ContextMenuTrigger`, `ContextMenuContent`, `ContextMenuItem`, `ContextMenuCheckboxItem`, `ContextMenuRadioItem`, `ContextMenuLabel`, `ContextMenuSeparator`, `ContextMenuShortcut`, `ContextMenuGroup`, `ContextMenuPortal`, `ContextMenuSub`, `ContextMenuSubContent`, `ContextMenuSubTrigger`, `ContextMenuRadioGroup`
 
 ```tsx
-import { ContextMenu, ContextMenuTrigger, ContextMenuContent, ContextMenuItem } from "@vibes/ds"
+import { ContextMenu, ContextMenuTrigger, ContextMenuContent, ContextMenuItem } from "@eidge-vibes/ds"
 
 <ContextMenu>
   <ContextMenuTrigger>Right click here</ContextMenuTrigger>
@@ -407,7 +407,7 @@ Modal dialog overlay.
 **Props (DialogFooter):** `showCloseButton` — boolean (default `false`)
 
 ```tsx
-import { Dialog, DialogTrigger, DialogContent, DialogHeader, DialogTitle, DialogDescription, DialogFooter } from "@vibes/ds"
+import { Dialog, DialogTrigger, DialogContent, DialogHeader, DialogTitle, DialogDescription, DialogFooter } from "@eidge-vibes/ds"
 
 <Dialog>
   <DialogTrigger asChild><Button>Open</Button></DialogTrigger>
@@ -428,7 +428,7 @@ import { Dialog, DialogTrigger, DialogContent, DialogHeader, DialogTitle, Dialog
 RTL/LTR direction context provider.
 
 ```tsx
-import { DirectionProvider, useDirection } from "@vibes/ds"
+import { DirectionProvider, useDirection } from "@eidge-vibes/ds"
 
 <DirectionProvider dir="rtl">...</DirectionProvider>
 ```
@@ -442,7 +442,7 @@ Bottom sheet drawer. Requires `vaul` peer dependency.
 **Exports:** `Drawer`, `DrawerTrigger`, `DrawerContent`, `DrawerHeader`, `DrawerTitle`, `DrawerDescription`, `DrawerFooter`, `DrawerClose`, `DrawerPortal`, `DrawerOverlay`
 
 ```tsx
-import { Drawer, DrawerTrigger, DrawerContent, DrawerHeader, DrawerTitle, DrawerFooter } from "@vibes/ds"
+import { Drawer, DrawerTrigger, DrawerContent, DrawerHeader, DrawerTitle, DrawerFooter } from "@eidge-vibes/ds"
 
 <Drawer>
   <DrawerTrigger asChild><Button>Open</Button></DrawerTrigger>
@@ -462,7 +462,7 @@ Dropdown menu triggered by a button.
 **Exports:** `DropdownMenu`, `DropdownMenuTrigger`, `DropdownMenuContent`, `DropdownMenuGroup`, `DropdownMenuLabel`, `DropdownMenuItem`, `DropdownMenuCheckboxItem`, `DropdownMenuRadioGroup`, `DropdownMenuRadioItem`, `DropdownMenuSeparator`, `DropdownMenuShortcut`, `DropdownMenuSub`, `DropdownMenuSubTrigger`, `DropdownMenuSubContent`, `DropdownMenuPortal`
 
 ```tsx
-import { DropdownMenu, DropdownMenuTrigger, DropdownMenuContent, DropdownMenuItem } from "@vibes/ds"
+import { DropdownMenu, DropdownMenuTrigger, DropdownMenuContent, DropdownMenuItem } from "@eidge-vibes/ds"
 
 <DropdownMenu>
   <DropdownMenuTrigger asChild><Button>Open</Button></DropdownMenuTrigger>
@@ -482,7 +482,7 @@ Empty state placeholder.
 **Exports:** `Empty`, `EmptyHeader`, `EmptyTitle`, `EmptyDescription`, `EmptyContent`, `EmptyMedia`
 
 ```tsx
-import { Empty, EmptyTitle, EmptyDescription } from "@vibes/ds"
+import { Empty, EmptyTitle, EmptyDescription } from "@eidge-vibes/ds"
 
 <Empty>
   <EmptyTitle>No items found</EmptyTitle>
@@ -499,7 +499,7 @@ Form field wrapper with label, description, and error.
 **Exports:** `Field`, `FieldLabel`, `FieldDescription`, `FieldError`, `FieldGroup`, `FieldLegend`, `FieldSeparator`, `FieldSet`, `FieldContent`, `FieldTitle`
 
 ```tsx
-import { Field, FieldLabel, FieldDescription, FieldError } from "@vibes/ds"
+import { Field, FieldLabel, FieldDescription, FieldError } from "@eidge-vibes/ds"
 
 <Field>
   <FieldLabel>Email</FieldLabel>
@@ -518,7 +518,7 @@ Card shown on hover.
 **Exports:** `HoverCard`, `HoverCardTrigger`, `HoverCardContent`
 
 ```tsx
-import { HoverCard, HoverCardTrigger, HoverCardContent } from "@vibes/ds"
+import { HoverCard, HoverCardTrigger, HoverCardContent } from "@eidge-vibes/ds"
 
 <HoverCard>
   <HoverCardTrigger>Hover me</HoverCardTrigger>
@@ -533,7 +533,7 @@ import { HoverCard, HoverCardTrigger, HoverCardContent } from "@vibes/ds"
 Text input field.
 
 ```tsx
-import { Input } from "@vibes/ds"
+import { Input } from "@eidge-vibes/ds"
 
 <Input type="email" placeholder="Email" />
 ```
@@ -547,7 +547,7 @@ Groups an input with addons (icons, buttons, text).
 **Exports:** `InputGroup`, `InputGroupAddon`, `InputGroupButton`, `InputGroupText`, `InputGroupInput`, `InputGroupTextarea`
 
 ```tsx
-import { InputGroup, InputGroupInput, InputGroupText } from "@vibes/ds"
+import { InputGroup, InputGroupInput, InputGroupText } from "@eidge-vibes/ds"
 
 <InputGroup>
   <InputGroupText><SearchIcon /></InputGroupText>
@@ -564,7 +564,7 @@ One-time password input. Requires `input-otp` peer dependency.
 **Exports:** `InputOTP`, `InputOTPGroup`, `InputOTPSlot`, `InputOTPSeparator`
 
 ```tsx
-import { InputOTP, InputOTPGroup, InputOTPSlot, InputOTPSeparator } from "@vibes/ds"
+import { InputOTP, InputOTPGroup, InputOTPSlot, InputOTPSeparator } from "@eidge-vibes/ds"
 
 <InputOTP maxLength={6}>
   <InputOTPGroup>
@@ -590,7 +590,7 @@ List item with media, content, and actions.
 **Exports:** `Item`, `ItemMedia`, `ItemContent`, `ItemActions`, `ItemGroup`, `ItemSeparator`, `ItemTitle`, `ItemDescription`, `ItemHeader`, `ItemFooter`
 
 ```tsx
-import { Item, ItemContent, ItemTitle, ItemDescription, ItemGroup } from "@vibes/ds"
+import { Item, ItemContent, ItemTitle, ItemDescription, ItemGroup } from "@eidge-vibes/ds"
 
 <ItemGroup>
   <Item>
@@ -611,7 +611,7 @@ Keyboard shortcut indicator.
 **Exports:** `Kbd`, `KbdGroup`
 
 ```tsx
-import { Kbd, KbdGroup } from "@vibes/ds"
+import { Kbd, KbdGroup } from "@eidge-vibes/ds"
 
 <KbdGroup><Kbd>⌘</Kbd><Kbd>K</Kbd></KbdGroup>
 ```
@@ -623,7 +623,7 @@ import { Kbd, KbdGroup } from "@vibes/ds"
 Form label.
 
 ```tsx
-import { Label } from "@vibes/ds"
+import { Label } from "@eidge-vibes/ds"
 
 <Label htmlFor="email">Email</Label>
 ```
@@ -637,7 +637,7 @@ Horizontal menu bar.
 **Exports:** `Menubar`, `MenubarMenu`, `MenubarTrigger`, `MenubarContent`, `MenubarItem`, `MenubarSeparator`, `MenubarLabel`, `MenubarGroup`, `MenubarShortcut`, `MenubarCheckboxItem`, `MenubarRadioGroup`, `MenubarRadioItem`, `MenubarSub`, `MenubarSubTrigger`, `MenubarSubContent`, `MenubarPortal`
 
 ```tsx
-import { Menubar, MenubarMenu, MenubarTrigger, MenubarContent, MenubarItem } from "@vibes/ds"
+import { Menubar, MenubarMenu, MenubarTrigger, MenubarContent, MenubarItem } from "@eidge-vibes/ds"
 
 <Menubar>
   <MenubarMenu>
@@ -658,7 +658,7 @@ Browser-native select element.
 **Exports:** `NativeSelect`, `NativeSelectOptGroup`, `NativeSelectOption`
 
 ```tsx
-import { NativeSelect, NativeSelectOption } from "@vibes/ds"
+import { NativeSelect, NativeSelectOption } from "@eidge-vibes/ds"
 
 <NativeSelect>
   <NativeSelectOption value="a">Option A</NativeSelectOption>
@@ -675,7 +675,7 @@ Site navigation with dropdowns.
 **Exports:** `NavigationMenu`, `NavigationMenuList`, `NavigationMenuItem`, `NavigationMenuContent`, `NavigationMenuTrigger`, `NavigationMenuLink`, `NavigationMenuIndicator`, `NavigationMenuViewport`, `navigationMenuTriggerStyle`
 
 ```tsx
-import { NavigationMenu, NavigationMenuList, NavigationMenuItem, NavigationMenuTrigger, NavigationMenuContent, NavigationMenuLink } from "@vibes/ds"
+import { NavigationMenu, NavigationMenuList, NavigationMenuItem, NavigationMenuTrigger, NavigationMenuContent, NavigationMenuLink } from "@eidge-vibes/ds"
 
 <NavigationMenu>
   <NavigationMenuList>
@@ -698,7 +698,7 @@ Page navigation controls.
 **Exports:** `Pagination`, `PaginationContent`, `PaginationItem`, `PaginationLink`, `PaginationPrevious`, `PaginationNext`, `PaginationEllipsis`
 
 ```tsx
-import { Pagination, PaginationContent, PaginationItem, PaginationLink, PaginationPrevious, PaginationNext } from "@vibes/ds"
+import { Pagination, PaginationContent, PaginationItem, PaginationLink, PaginationPrevious, PaginationNext } from "@eidge-vibes/ds"
 
 <Pagination>
   <PaginationContent>
@@ -718,7 +718,7 @@ Floating content panel.
 **Exports:** `Popover`, `PopoverTrigger`, `PopoverContent`, `PopoverAnchor`, `PopoverHeader`, `PopoverTitle`, `PopoverDescription`
 
 ```tsx
-import { Popover, PopoverTrigger, PopoverContent } from "@vibes/ds"
+import { Popover, PopoverTrigger, PopoverContent } from "@eidge-vibes/ds"
 
 <Popover>
   <PopoverTrigger asChild><Button>Open</Button></PopoverTrigger>
@@ -733,7 +733,7 @@ import { Popover, PopoverTrigger, PopoverContent } from "@vibes/ds"
 Progress bar indicator.
 
 ```tsx
-import { Progress } from "@vibes/ds"
+import { Progress } from "@eidge-vibes/ds"
 
 <Progress value={60} />
 ```
@@ -747,7 +747,7 @@ Radio button group.
 **Exports:** `RadioGroup`, `RadioGroupItem`
 
 ```tsx
-import { RadioGroup, RadioGroupItem } from "@vibes/ds"
+import { RadioGroup, RadioGroupItem } from "@eidge-vibes/ds"
 
 <RadioGroup defaultValue="option-one">
   <RadioGroupItem value="option-one" id="r1" />
@@ -764,7 +764,7 @@ Resizable panel layout. Requires `react-resizable-panels` peer dependency.
 **Exports:** `ResizablePanelGroup`, `ResizablePanel`, `ResizableHandle`
 
 ```tsx
-import { ResizablePanelGroup, ResizablePanel, ResizableHandle } from "@vibes/ds"
+import { ResizablePanelGroup, ResizablePanel, ResizableHandle } from "@eidge-vibes/ds"
 
 <ResizablePanelGroup direction="horizontal">
   <ResizablePanel>Panel One</ResizablePanel>
@@ -782,7 +782,7 @@ Custom scrollbar container.
 **Exports:** `ScrollArea`, `ScrollBar`
 
 ```tsx
-import { ScrollArea } from "@vibes/ds"
+import { ScrollArea } from "@eidge-vibes/ds"
 
 <ScrollArea className="h-72 w-48 rounded-md border">
   <div className="p-4">Scrollable content...</div>
@@ -798,7 +798,7 @@ Styled select dropdown.
 **Exports:** `Select`, `SelectTrigger`, `SelectValue`, `SelectContent`, `SelectGroup`, `SelectLabel`, `SelectItem`, `SelectSeparator`, `SelectScrollUpButton`, `SelectScrollDownButton`
 
 ```tsx
-import { Select, SelectTrigger, SelectValue, SelectContent, SelectItem } from "@vibes/ds"
+import { Select, SelectTrigger, SelectValue, SelectContent, SelectItem } from "@eidge-vibes/ds"
 
 <Select>
   <SelectTrigger><SelectValue placeholder="Pick one" /></SelectTrigger>
@@ -818,7 +818,7 @@ Visual divider line.
 **Props:** `orientation` — `"horizontal"` | `"vertical"`
 
 ```tsx
-import { Separator } from "@vibes/ds"
+import { Separator } from "@eidge-vibes/ds"
 
 <Separator />
 <Separator orientation="vertical" />
@@ -833,7 +833,7 @@ Side panel overlay.
 **Exports:** `Sheet`, `SheetTrigger`, `SheetContent`, `SheetHeader`, `SheetTitle`, `SheetDescription`, `SheetFooter`, `SheetClose`
 
 ```tsx
-import { Sheet, SheetTrigger, SheetContent, SheetHeader, SheetTitle } from "@vibes/ds"
+import { Sheet, SheetTrigger, SheetContent, SheetHeader, SheetTitle } from "@eidge-vibes/ds"
 
 <Sheet>
   <SheetTrigger asChild><Button>Open</Button></SheetTrigger>
@@ -852,7 +852,7 @@ App sidebar navigation. Complex component with many sub-components.
 **Exports:** `SidebarProvider`, `Sidebar`, `SidebarHeader`, `SidebarContent`, `SidebarFooter`, `SidebarGroup`, `SidebarGroupLabel`, `SidebarGroupAction`, `SidebarGroupContent`, `SidebarMenu`, `SidebarMenuItem`, `SidebarMenuButton`, `SidebarMenuAction`, `SidebarMenuBadge`, `SidebarMenuSkeleton`, `SidebarMenuSub`, `SidebarMenuSubItem`, `SidebarMenuSubButton`, `SidebarInput`, `SidebarInset`, `SidebarRail`, `SidebarSeparator`, `SidebarTrigger`, `useSidebar`
 
 ```tsx
-import { SidebarProvider, Sidebar, SidebarContent, SidebarGroup, SidebarGroupLabel, SidebarMenu, SidebarMenuItem, SidebarMenuButton } from "@vibes/ds"
+import { SidebarProvider, Sidebar, SidebarContent, SidebarGroup, SidebarGroupLabel, SidebarMenu, SidebarMenuItem, SidebarMenuButton } from "@eidge-vibes/ds"
 
 <SidebarProvider>
   <Sidebar>
@@ -877,7 +877,7 @@ import { SidebarProvider, Sidebar, SidebarContent, SidebarGroup, SidebarGroupLab
 Loading placeholder animation.
 
 ```tsx
-import { Skeleton } from "@vibes/ds"
+import { Skeleton } from "@eidge-vibes/ds"
 
 <Skeleton className="h-4 w-[250px]" />
 ```
@@ -889,7 +889,7 @@ import { Skeleton } from "@vibes/ds"
 Range slider input.
 
 ```tsx
-import { Slider } from "@vibes/ds"
+import { Slider } from "@eidge-vibes/ds"
 
 <Slider defaultValue={[50]} max={100} step={1} />
 ```
@@ -903,7 +903,7 @@ Toast notifications. Requires `sonner` peer dependency.
 **Export:** `Toaster`
 
 ```tsx
-import { Toaster } from "@vibes/ds"
+import { Toaster } from "@eidge-vibes/ds"
 import { toast } from "sonner"
 
 // In your app layout:
@@ -920,7 +920,7 @@ toast("Event created", { description: "Details here" })
 Loading spinner animation.
 
 ```tsx
-import { Spinner } from "@vibes/ds"
+import { Spinner } from "@eidge-vibes/ds"
 
 <Spinner />
 ```
@@ -932,7 +932,7 @@ import { Spinner } from "@vibes/ds"
 Toggle switch input.
 
 ```tsx
-import { Switch } from "@vibes/ds"
+import { Switch } from "@eidge-vibes/ds"
 
 <Switch id="mode" />
 ```
@@ -946,7 +946,7 @@ Data table.
 **Exports:** `Table`, `TableHeader`, `TableBody`, `TableFooter`, `TableHead`, `TableRow`, `TableCell`, `TableCaption`
 
 ```tsx
-import { Table, TableHeader, TableBody, TableRow, TableHead, TableCell } from "@vibes/ds"
+import { Table, TableHeader, TableBody, TableRow, TableHead, TableCell } from "@eidge-vibes/ds"
 
 <Table>
   <TableHeader>
@@ -975,7 +975,7 @@ Tabbed content panels.
 **TabsList variants:** `default`, `line`
 
 ```tsx
-import { Tabs, TabsList, TabsTrigger, TabsContent } from "@vibes/ds"
+import { Tabs, TabsList, TabsTrigger, TabsContent } from "@eidge-vibes/ds"
 
 <Tabs defaultValue="tab1">
   <TabsList>
@@ -994,7 +994,7 @@ import { Tabs, TabsList, TabsTrigger, TabsContent } from "@vibes/ds"
 Multi-line text input.
 
 ```tsx
-import { Textarea } from "@vibes/ds"
+import { Textarea } from "@eidge-vibes/ds"
 
 <Textarea placeholder="Type here..." />
 ```
@@ -1010,7 +1010,7 @@ Two-state toggle button.
 **Sizes:** `default`, `sm`, `lg`
 
 ```tsx
-import { Toggle } from "@vibes/ds"
+import { Toggle } from "@eidge-vibes/ds"
 import { BoldIcon } from "lucide-react"
 
 <Toggle aria-label="Toggle bold"><BoldIcon /></Toggle>
@@ -1027,7 +1027,7 @@ Group of toggle buttons.
 **Exports:** `ToggleGroup`, `ToggleGroupItem`
 
 ```tsx
-import { ToggleGroup, ToggleGroupItem } from "@vibes/ds"
+import { ToggleGroup, ToggleGroupItem } from "@eidge-vibes/ds"
 
 <ToggleGroup type="single">
   <ToggleGroupItem value="a">A</ToggleGroupItem>
@@ -1046,7 +1046,7 @@ Hover tooltip.
 **Note:** Wrap your app with `<TooltipProvider>` once.
 
 ```tsx
-import { TooltipProvider, Tooltip, TooltipTrigger, TooltipContent } from "@vibes/ds"
+import { TooltipProvider, Tooltip, TooltipTrigger, TooltipContent } from "@eidge-vibes/ds"
 
 <TooltipProvider>
   <Tooltip>
@@ -1070,4 +1070,4 @@ This design system uses the **Lyra** style with a **yellow** primary color on a 
 - `--radius`: `0.625rem`
 - `--font-sans`: Public Sans
 
-The full theme is in `@vibes/ds/styles.css`. Override any CSS variable to customize.
+The full theme is in `@eidge-vibes/ds/styles.css`. Override any CSS variable to customize.
