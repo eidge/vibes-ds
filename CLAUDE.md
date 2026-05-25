@@ -16,8 +16,6 @@ pnpm lint               # ESLint
 
 **Always run `pnpm typecheck` after editing component source or the barrel export.** The build will also catch type errors during DTS generation, but `typecheck` is faster for iteration.
 
-**pnpm path note:** pnpm is available at `/Users/hugoribeira/.asdf/installs/nodejs/24.5.0/bin/pnpm`. If `pnpm` isn't found, prefix with `export PATH="/Users/hugoribeira/.asdf/installs/nodejs/24.5.0/bin:$PATH"`.
-
 ## Project structure
 
 ```
